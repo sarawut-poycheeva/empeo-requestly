@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Empeo Requestly",
+  "description": "Redirect Module Federation module files to a local dev server (localhost:3000), several modules at once.",
+  "version": "1.0.0",
+  "permissions": ["declarativeNetRequest", "storage"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Empeo Requestly"
+  }
+}

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="popup.css" />
+    <title>Empeo Requestly</title>
+  </head>
+  <body>
+    <header class="header">
+      <div class="title">
+        <span class="logo">⇆</span>
+        <span>Empeo Requestly</span>
+      </div>
+      <div class="header-right">
+        <span class="target">→ :3000</span>
+        <label class="switch" title="Enable / disable all redirects">
+          <input type="checkbox" id="globalToggle" />
+          <span class="slider"></span>
+        </label>
+      </div>
+    </header>
+
+    <ul class="list" id="list"></ul>
+    <p class="empty" id="empty" hidden>ยังไม่มี module — เพิ่มด้านล่างได้เลย</p>
+
+    <form class="add" id="addForm">
+      <input
+        type="text"
+        id="pathInput"
+        placeholder="empeo-xxx/main.js"
+        autocomplete="off"
+        spellcheck="false"
+      />
+      <button type="submit">Add</button>
+    </form>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
